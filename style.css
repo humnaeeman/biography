@@ -13,68 +13,9 @@ hr {
     margin: 30px auto;
     opacity: 0.5;
 }
-.nav{
-    background-color: #1b2739;
-    height: 80px;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 1000;
-    background-color: rgba(25, 38, 58, 0.85);
-    backdrop-filter: blur(10px);
-}
-.nav-link{
-    color: #D9B875;
-    font-size: 18px;
-    font-weight: bold;
-}
-.nav-link:hover{
-    color: #D9B875;
-    font-size: 20px;
-    font-weight: bold;  
-}
-.nav-link :click{
-    color: #D9B875;
-    font-size: 20px;
-}
- .dropdown-menu{
-    background-color: #D9B875;    
-} 
-.dropdown-item{
-     background-color: #D9B875;
-}
-.dropdown-item:hover {
-    background-color: #D9B875;
-}
  body {
         position: relative;
         height: 100%;
-      }
-.carousel-item {
-    height: 400px;
-     background-color: #101A2B;
-     position: relative;
-}
-.carousel-item img {
-    width: 100%;
-    height: 400px;
-    object-fit: contain;
-      transition: 0.4s ease;
-}
-.carousel-item img:hover{
- /* filter: brightness(85%); */
-   filter: sepia(35%) brightness(85%);
-}
-.slide-btn {
-    position: absolute;
-    top: 90%;
-    left: 63%;
-    transform: translate(-50%, -50%);
-    border: 2px solid #19263A;
-    padding: 10px 20px;
-    border-radius: 10px;
-    background-color: #D9B875;
 }
 h1 {
     color: #D9B875;
@@ -86,6 +27,8 @@ h3 {
     text-align: LEFT;
     margin-top: 20px;
     margin-left: 40px;
+    font-size: 35px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 p {
     color: #f7f6f4;
@@ -100,29 +43,38 @@ b {
     text-align: left;
     margin-top: 5px;
     margin-left: 25px;
-    font-size: 26px;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
 }
 .intro {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     margin-top: 20px;
-    margin-left: 10px;
 }
-.intro-images {
-    display: flex;
-    flex-direction:column;
-    align-items: center;
-    justify-content:center;
-    margin-top: 20px;
-    margin-right: 50px;
+.intro-text {
+    width: 85%;
+    text-align: center;
+}
+.intro-text h3 {
+    text-align: center;
+    margin: 35px 0 20px;
+    font-size: 30px;
+    font-weight: bold;
+}
+.intro-text p {
+    text-indent: 0;
+    margin: 15px 0;
+    line-height: 1.8;
+    font-size: 18px;
+    text-align: justify;
 }
 .intro img {
-    width: 500px;
-    height: 400px;
+    width: 400px;
+    height: 500px;
     object-fit: fill;
-    margin-left: 50px;
+    margin-left: 0;
     margin-top: 20px;
     border: 2px solid #D9B875;
     border-radius: 10px;
@@ -131,21 +83,71 @@ b {
     transform: scale(1.05);
     transition: 0.3s ease;
 }
+.content-div{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-evenly;
+}
+.div-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.content-div img,
+.div-content img {
+    width: 40%;
+    height: 500px;
+    object-fit: cover;
+}
+.content-div div,
+.div-content div {
+    width: 45%;
+    text-align: center;
+    justify-content: center;
+}
+.intro-btn{
+    background-color: #D9B875;
+    border: 3px solid #333435;
+    border-radius: 15px;
+    padding: 15px 25px;
+   font-size: 24px;
+   font-family: cursive;
+   left: 30px;
+}
 .cards {
     align-items: center;
     justify-content: center;
     margin-top: 20px;
-    margin-left: 55px;
+    margin-left: 0px;
      display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
+.cards{
+    width: 90%;
+    margin: 20px auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 992px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 576px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
 .card {
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
     background-color: #19263A;
     border-radius: 10px;
     overflow: hidden;
     transition: transform 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
 }
 .card img {
     width: 100%;
@@ -174,39 +176,6 @@ b {
 .card button:hover {
     background-color: #B99A5C;
 }
-a{
-      color: #D9B875;
-    font-size: 18px;
-    font-weight: bold;
-    text-decoration:none ;
-}
-a:hover{
-     color: #D9B875;
-    font-size: 20px;
-    font-weight: bold; 
-}
-.footer-container{
-    display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-     justify-content: space-between;
-      padding: 30px 8%;
-}
-.footer-links{
-     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-.footer-categories{
-  display: flex;
-    flex-direction: column;
-     align-items: flex-start;
-}
-.footer-contact{
-      display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
 .copyright{
     color: #D9B875;
     text-align: center;
@@ -223,11 +192,80 @@ html {
 section {
     scroll-margin-top: 100px;
 }
-.intro-btn{
-    background-color: #D9B875;
-    border: 3px solid #333435;
-    border-radius: 15px;
-    padding: 10px 20px;
-   font-size: medium;
-   left: 30px;
+.footer-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 30px 8%;
+    width: 100%;
+}
+.footer-items {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-container h3 {
+    margin: 0 0 15px 0;
+    text-align: left;
+    font-size: 22px;
+}
+.footer-container h6 {
+    margin: 8px 0;
+    font-size: 18px;
+}
+footer .footer-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+footer .footer-items {
+    flex: 1;
+    min-width: 0;
+}
+button {
+    font-family: cursive;
+}
+.banner img {
+     width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+.banner {
+    position: relative;
+}
+.banner img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
+.banner-text {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+}
+.banner-text h1 {
+    font-family: serif;
+    font-size: 65px;
+    font-weight: bolder;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.banner-text p {
+    text-align: center;
+    font-size: 20px;
+    margin: 0 auto;
+    width: 80%;
 }
