@@ -103,3 +103,21 @@ section {
     margin: 0 auto;
     width: 80%;
 }
+@media (max-width: 768px) {
+    .banner img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.banner-text {
+    top: 50%;
+    width: 95%;
+}
+.banner-text h1 {
+    font-size: 28px;
+}
+.banner-text p {
+    font-size: 14px;
+    width: 100%;
+}
+}

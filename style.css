@@ -36,13 +36,11 @@ p {
     margin-top: 5px;
     margin-left: 25px;
     font-size: 20px;
-    text-indent: 30px;
 }
 b {
     color: #D9B875;
     text-align: left;
     margin-top: 5px;
-    margin-left: 25px;
     font-size: 25px;
     font-family: 'Times New Roman', Times, serif;
 }
@@ -119,7 +117,7 @@ b {
     justify-content: center;
     margin-top: 20px;
     margin-left: 0px;
-     display: grid;
+    display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
@@ -127,16 +125,6 @@ b {
     width: 90%;
     margin: 20px auto;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-@media (max-width: 992px) {
-    .cards {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-@media (max-width: 576px) {
-    .cards {
-        grid-template-columns: 1fr;
-    }
 }
 .card {
     width: 100%;
@@ -268,4 +256,72 @@ button {
     font-size: 20px;
     margin: 0 auto;
     width: 80%;
+}
+@media (min-width: 320px) and (max-width: 767px) {
+    .intro-text {
+        width: 95%;
+    }
+    .intro-text h3 {
+        font-size: 22px;
+    }
+    .intro-text p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+    .intro-btn {
+        font-size: 18px;
+    }
+.content-div,
+.div-content {
+    flex-direction: column;
+    align-items: center;
+}
+.content-div img,
+.div-content img {
+    width: 90%;
+    height: 220px;
+    object-fit: cover;
+    margin: 15px auto;
+    order: -1;
+}
+.content-div div,
+.div-content div {
+    width: 95%;
+    padding: 0 8px;
+    margin: 0 auto;
+}
+.content-div p,
+.div-content p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 10px 0;
+    text-align: justify;
+    text-indent: 0;
+}
+    .cards {
+        grid-template-columns: 1fr;
+    }
+    .banner img {
+        width: 100%;
+        height: 250px;
+        aspect-ratio: 16 / 5;
+        object-fit: cover;
+    }
+    .banner-text {
+    top: 50%;
+    width: 95%;
+}
+.banner-text h1 {
+    font-size: 28px;
+}
+.banner-text p {
+    font-size: 14px;
+    width: 100%;
+}
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
