@@ -136,8 +136,10 @@ a:not(.logo):hover::after {
     color: #D9B875;
     font-size: 28px;
 }
+/* TABLET AND MOBILE NAVBAR */
 @media (max-width: 991px) {
     .nav {
+        width: 100%;
         height: auto;
         min-height: 80px;
         padding: 0;
@@ -157,6 +159,7 @@ a:not(.logo):hover::after {
         align-items: flex-start;
     }
 }
+/* MOBILE NAVBAR */
 @media (max-width: 767px) {
     #navbar .logo img {
         width: 120px !important;
@@ -164,3 +167,52 @@ a:not(.logo):hover::after {
         object-fit: contain;
     }
 }
+/* TABLET FOOTER */
+@media (min-width: 768px) and (max-width: 991px) {
+    footer .footer-container {
+        flex-wrap: wrap;
+        gap: 25px;
+        padding: 30px 5%;
+    }
+    footer .footer-items {
+        flex: 1 1 calc(50% - 25px);
+        min-width: 0;
+    }
+    footer .footer-items:last-child {
+        flex-basis: 100%;
+    }
+}
+/* MOBILE FOOTER */
+@media (max-width: 767px) {
+    footer .footer-container {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        padding: 25px 8%;
+        width: 100%;
+    }
+    footer .footer-items {
+        width: 100%;
+        flex: none;
+        min-width: 0;
+    }
+    footer .footer-container h3 {
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+    footer .footer-container h6 {
+        font-size: 17px;
+        margin: 7px 0;
+    }
+    footer .footer-items p {
+        overflow-wrap: anywhere;
+        font-size: 16px;
+    }
+    .copyright h5 {
+        font-size: 17px;
+        padding: 0 15px;
+        line-height: 1.5;
+    }
+}
+
