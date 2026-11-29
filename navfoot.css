@@ -138,11 +138,14 @@ a:not(.logo):hover::after {
 }
 @media (max-width: 991px) {
     .nav {
-        height: 110px;
-        min-height: 60px;
+        height: auto;
+        min-height: 80px;
+        padding: 0;
     }
     #navbar {
+        min-height: 80px;
         flex-wrap: wrap;
+        align-items: center;
     }
     .navbar-collapse {
         flex-basis: 100%;
@@ -152,5 +155,12 @@ a:not(.logo):hover::after {
     }
     .navbar-nav {
         align-items: flex-start;
+    }
+}
+@media (max-width: 767px) {
+    #navbar .logo img {
+        width: 120px !important;
+        height: 70px;
+        object-fit: contain;
     }
 }
