@@ -259,13 +259,13 @@ button {
 }
 @media (min-width: 320px) and (max-width: 767px) {
     .intro-text {
-        width: 95%;
+        width: 100%;
     }
     .intro-text h3 {
-        font-size: 22px;
+        font-size: 23px;
     }
     .intro-text p {
-        font-size: 16px;
+        font-size: 18px;
         line-height: 1.7;
     }
     .intro-btn {
@@ -286,13 +286,13 @@ button {
 }
 .content-div div,
 .div-content div {
-    width: 95%;
+    width: 100%;
     padding: 0 8px;
     margin: 0 auto;
 }
 .content-div p,
 .div-content p {
-    font-size: 15px;
+    font-size: 16px;
     line-height: 1.5;
     margin: 10px 0;
     text-align: justify;
