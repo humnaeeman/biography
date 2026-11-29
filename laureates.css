@@ -115,13 +115,13 @@ html, body {
     overflow-x: hidden;
 }
 @media (max-width: 768px) {
-    .banner img {
+.banner img {
         width: 100%;
         height: 250px;
         aspect-ratio: 16 / 5;
-        object-fit: cover;
+        object-fit: contain;
     }
-    .banner-text {
+.banner-text {
     top: 50%;
     width: 95%;
 }
@@ -129,6 +129,23 @@ html, body {
     font-size: 28px;
 }
 .banner-text p {
+    font-size: 14px;
+    width: 100%;
+}
+.bio-banner img {
+        width: 100%;
+        height: 250px;
+        aspect-ratio: 16 / 5;
+        object-fit: contain;
+    }
+.bio-banner text {
+    top: 50%;
+    width: 95%;
+}
+.bio-banner text h1 {
+    font-size: 28px;
+}
+.bio-banner text p {
     font-size: 14px;
     width: 100%;
 }

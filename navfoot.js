@@ -24,7 +24,7 @@ document.getElementById("navbar").innerHTML = `
 <a class="nav-link" href="gallery.html">Gallery</a>
 </li>
 <li class="nav-item">
-<a class="nav-link" href="explore.html">Site Map</a>
+<a class="nav-link" href="Explore.html">Site Map</a>
 </li>
 <li class="nav-item">
 <a class="nav-link" href="contact.html">Contact us</a>
