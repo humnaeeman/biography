@@ -27,15 +27,16 @@ h3 {
     color: #D9B875;
     text-align: LEFT;
     margin-top: 20px;
-    margin-left: 40px;
+    font-size: 35px;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 p {
     color: #f7f6f4;
     margin-top: 5px;
-    margin-left: 25px;
+    margin-left: 35px;
+    margin-right: 35px;
     font-size: 20px;
-    text-indent: 30px;
+    font-family: 'Times New Roman', Times, serif;
 }
 b {
     color: #D9B875;
@@ -114,6 +115,71 @@ html, body {
     width: 100%;
     overflow-x: hidden;
 }
+.biography p{
+    text-align: left;
+    justify-content: space-around;
+    align-items: start;
+}
+.content-div{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+}
+.div-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.content-div img,
+.div-content img {
+    width: 40%;
+    height: 500px;
+    object-fit: cover;
+}
+.content-div div,
+.div-content div {
+    width: 50%;
+    text-align: center;
+    justify-content: center;
+}
+
+.education {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-around
+}
+.edu-text {
+    width: 85%;
+    text-align:left;
+}
+.edu-text h3 {
+    text-align: left;
+    font-size: 30px;
+    font-weight: bold;
+}
+.edu-text p {
+    margin: 15px 0;
+    line-height: 1.8;
+    font-size: 18px;
+    text-align: justify;
+}
+.education img {
+    width: 400px;
+    height: 500px;
+    object-fit: fill;
+    margin-left: 0;
+    margin-top: 20px;
+    border: 2px solid #D9B875;
+    border-radius: 10px;
+}
+.education img:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+
+
 @media (max-width: 768px) {
 .banner img {
         width: 100%;
@@ -125,28 +191,51 @@ html, body {
     top: 50%;
     width: 95%;
 }
+.banner-text h1 {.banner img {
+        width: 100%;
+        height: 250px;
+        aspect-ratio: 16 / 5;
+        object-fit: cover;
+    }
+.banner-text {
+    top: 50%;
+    width: 95%;
+}
 .banner-text h1 {
     font-size: 28px;
 }
 .banner-text p {
     font-size: 14px;
     width: 100%;
-}
-.bio-banner img {
-        width: 100%;
-        height: 250px;
-        aspect-ratio: 16 / 5;
-        object-fit: contain;
-    }
-.bio-banner text {
-    top: 50%;
-    width: 95%;
-}
-.bio-banner text h1 {
     font-size: 28px;
 }
-.bio-banner text p {
+.banner-text p {
     font-size: 14px;
     width: 100%;
+}
+.bio-banner {
+    width: 100%;
+    overflow: hidden;
+}
+
+.bio-banner img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+}
+}
+.biography h1 {
+        font-size: 38px;
+        text-align: center;
+        margin: 30px 0;
+        width: 100%;
+}
+.biography p {
+    margin-left: 15px;
+    margin-right: 15px;
+    font-size: 18px;
+    align-items: start;
 }
 }
