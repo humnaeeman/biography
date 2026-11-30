@@ -186,6 +186,27 @@ html, body {
     object-fit: fill;
     filter: brightness(0.6);
 }
+.biography h1 {
+        font-size: 38px;
+        text-align: center;
+        margin: 30px 0;
+        width: 100%;
+}
+.biography p {
+    margin-left: 40px;
+    margin-right: 40px;
+    font-size: 18px;
+    align-items: start;
+}
+
+
+
+
+
+
+
+
+
 
 
 @media (max-width: 768px) {
@@ -232,16 +253,31 @@ html, body {
         aspect-ratio: 16 / 5;
         object-fit: cover;
 }
+.content-div,
+.div-content {
+    flex-direction: column;
+    align-items: center;
 }
-.biography h1 {
-        font-size: 38px;
-        text-align: center;
-        margin: 30px 0;
-        width: 100%;
+.content-div img,
+.div-content img {
+    width: 90%;
+    height: 220px;
+    object-fit: fill;
+    margin: 15px auto;
+    order: -1;
 }
-.biography p {
-    margin-left: 15px;
-    margin-right: 15px;
-    font-size: 18px;
-    align-items: start;
+.content-div div,
+.div-content div {
+    width: 100%;
+    padding: 0 8px;
+    margin: 0 auto;
+}
+.content-div p,
+.div-content p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 10px 0;
+    text-align: justify;
+    text-indent: 0;
+}
 }
