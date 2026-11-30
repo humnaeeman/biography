@@ -254,21 +254,65 @@ html, body {
     overflow-x: hidden;
 }
 @media (max-width: 768px) {
-    .banner img {
-        width: 100%;
-        height: 250px;
-        aspect-ratio: 16 / 5;
-        object-fit: cover;
-    }
-    .banner-text {
-    top: 50%;
-    width: 95%;
+.banner img {
+width: 100%;
+height: 250px;
+aspect-ratio: 16 / 5;
+object-fit: cover;
+}
+.banner-text {
+top: 50%;
+width: 95%;
 }
 .banner-text h1 {
-    font-size: 28px;
+font-size: 28px;
 }
 .banner-text p {
-    font-size: 14px;
+font-size: 14px;
+width: 100%;
+}
+.form {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.message{
+    width: 90%;
+}
+.contact-us {
+    width: 90%;
+    align-items: center;
+}
+.follow-heading {
+    text-align: center;
+    margin-left: 0;
+}
+.contact-social {
+    justify-content: center;
+    margin-left: 0;
+}
+.stay-touch {
+    width: 90%;
+    padding: 25px 15px;
+}
+.stay-touch h2 {
+    font-size: 25px;
+}
+.stay-touch p {
+    font-size: 15px;
+    margin-left: 0;
+    text-indent: 0;
+}
+.signup {
     width: 100%;
+}
+.signup input {
+    min-width: 0;
+}
+.signup button {
+    padding: 12px 15px;
+}
+.stay-icons {
+    gap: 20px;
 }
 }
