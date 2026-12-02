@@ -277,6 +277,45 @@ html, body {
     width: 100%;
     overflow-x: hidden;
 }
+.category-section {
+    width: 90%;
+    margin: 60px auto;
+}
+.category-section > h1 {
+    color: #D9B875;
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 35px;
+}
+.about-laureate {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.about-laureate img {
+    width: 30%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 4px solid #D9B875;
+}
+.about-laureate img:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+.laureate-intro {
+    width: 70%;
+}
+.laureate-intro h2 {
+    color: #D9B875;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+.laureate-intro p {
+    color: #f7f6f4;
+    font-size: 17px;
+    line-height: 1.8;
+}
 @media (max-width: 768px) {
 .banner img {
         width: 100%;
@@ -320,4 +359,15 @@ html, body {
 .cards {
         grid-template-columns: 1fr;
     }
+.about-laureate {
+        flex-direction: column;
+        align-items: center;
+    }
+.about-laureate img,
+.laureate-intro {
+        width: 100%;
+    }
+.about-laureate img {
+        height: 300px;
+    }    
 }

@@ -43,12 +43,12 @@ document.getElementById("footer").innerHTML = `
 </ul>
 <ul class="footer-items">
 <li><h3>Categories</h3></li>
-<li><a href="laureates.html">Physics</a></li>
-<li><a href="laureates.html">Chemistry</a></li>
-<li><a href="laureates.html">Medicine</a></li>
-<li><a href="laureates.html">Peace</a></li>
-<li><a href="laureates.html">Litrature</a></li>
-<li><a href="laureates.html">Economics</a></li>
+<li><a href="laureates.html?laureate=physics">Physics</a></li>
+<li><a href="laureates.html?laureate=chemistry">Chemistry</a></li>
+<li><a href="laureates.html?laureate=medicine">Medicine</a></li>
+<li><a href="laureates.html?laureate=peace">Peace</a></li>
+<li><a href="laureates.html?laureate=literatur">Literature</a></li>
+<li><a href="laureates.html?laureate=economics">Economics</a></li>
 </ul>
 <ul class="footer-items">  
 <li><h3>Contact us</h3></li>
