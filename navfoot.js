@@ -15,7 +15,7 @@ document.getElementById("navbar").innerHTML = `
 <a class="nav-link" href="about.html">About</a>
 </li>
 <li class="nav-item">
-<a class="nav-link" href="laureates.html">Biography</a>
+<a class="nav-link" href="Biography.html">Biography</a>
 </li>
 <li class="nav-item">
 <a class="nav-link" href="research.html">Books & Research</a>
@@ -37,9 +37,9 @@ document.getElementById("footer").innerHTML = `
     <ul class="footer-items">
 <li><h3>Important Links</h3></li>
 <li><a href="index.html">Home</a></li>
-<li><a href="#history">About</a></li>
-<li><a href="">Explore</a></li>
-<li><a href="">Gallery</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="explore.html">Explore</a></li>
+<li><a href="gallery.html">Gallery</a></li>
 </ul>
 <ul class="footer-items">
 <li><h3>Categories</h3></li>

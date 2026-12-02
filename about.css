@@ -111,6 +111,15 @@ section {
     margin: 0 auto;
     width: 80%;
 }
+.bio-banner {
+    position: relative;
+}
+.bio-banner img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
 .intro {
     display: flex;
     flex-direction: column;
@@ -248,43 +257,6 @@ h2{
     text-align: left;
     text-indent: 0;
 }
-@media (max-width: 768px) {
-    .banner img {
-        width: 100%;
-        height: 250px;
-        aspect-ratio: 16 / 5;
-        object-fit: cover;
-    }
-    .banner-text {
-    top: 50%;
-    width: 95%;
-}
-.banner-text h1 {
-    font-size: 28px;
-}
-.banner-text p {
-    font-size: 14px;
-    width: 100%;
-}
-    .content-div {
-        flex-direction: column;
-        align-items: center;
-    }
-    .content-div p {
-        width: 90%;
-    }
-    .intro img {
-        width: 90%;
-        height: auto;
-        object-fit: contain;
-    }
-    .cards {
-        grid-template-columns: repeat(2, 1fr);
-    }
-    .cards {
-        grid-template-columns: 1fr;
-    }
-}
 .ceremonies p {
      color: #f7f6f4;
     text-align: left;
@@ -304,4 +276,48 @@ h4 {
 html, body {
     width: 100%;
     overflow-x: hidden;
+}
+@media (max-width: 768px) {
+.banner img {
+        width: 100%;
+        height: 250px;
+        aspect-ratio: 16 / 5;
+        object-fit: cover;
+}
+.banner-text {
+    top: 50%;
+    width: 95%;
+}
+.banner-text h1 {
+    font-size: 28px;
+}
+.banner-text p {
+    font-size: 14px;
+    width: 100%;
+}
+.bio-banner img {
+        width: 100%;
+        height: 250px;
+        aspect-ratio: 16 / 5;
+        object-fit: fill;
+}v
+.content-div {
+     width: 90%;
+        flex-direction: column;
+        align-items: center;
+}
+.content-div p {
+        width: 90%;
+    }
+.intro img {
+        width: 90%;
+        height: auto;
+        object-fit: contain;
+    }
+.cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+.cards {
+        grid-template-columns: 1fr;
+    }
 }
