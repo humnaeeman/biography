@@ -3,9 +3,6 @@
     padding: 0;
     box-sizing: border-box;
 }
-body {
-    background-color: #101A2B;
-}
 hr {
     width: 85%;
     border: 0;
@@ -13,7 +10,8 @@ hr {
     margin: 30px auto;
     opacity: 0.5;
 }
- body {
+body {
+     background-color: #101A2B;
         position: relative;
         height: 100%;
 }
@@ -255,18 +253,52 @@ button {
     margin: 0 auto;
     width: 80%;
 }
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+.hero{
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+.hero img{
+    width: 450px;
+    height: 400px;
+    object-fit: fill;
+    margin-left: 0;
+    margin-top: 10px;
+    border: 2px solid #D9B875;
+    border-radius: 10px;
+}
+.hero-btn {
+     background-color: #D9B875;
+    border: 3px solid #333435;
+    border-radius: 15px;
+    padding: 15px 25px;
+   font-size: 24px;
+   font-family: cursive;
+   left: 30px;
+}
+.bio-banner {
+     width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
 @media (min-width: 320px) and (max-width: 767px) {
-    .intro-text {
+.intro-text {
         width: 100%;
     }
-    .intro-text h3 {
+.intro-text h3 {
         font-size: 23px;
     }
-    .intro-text p {
+.intro-text p {
         font-size: 18px;
         line-height: 1.7;
     }
-    .intro-btn {
+.intro-btn {
         font-size: 18px;
     }
 .content-div,
@@ -325,38 +357,4 @@ button {
     .cards {
         grid-template-columns: repeat(2, 1fr);
     }
-}
-html, body {
-    width: 100%;
-    overflow-x: hidden;
-}
-.hero{
-     display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin-top: 20px;
-}
-.hero img{
-    width: 450px;
-    height: 400px;
-    object-fit: fill;
-    margin-left: 0;
-    margin-top: 10px;
-    border: 2px solid #D9B875;
-    border-radius: 10px;
-}
-.hero-btn {
-     background-color: #D9B875;
-    border: 3px solid #333435;
-    border-radius: 15px;
-    padding: 15px 25px;
-   font-size: 24px;
-   font-family: cursive;
-   left: 30px;
-}
-.bio-banner {
-     width: 100%;
-    height: 220px;
-    object-fit: cover;
 }
