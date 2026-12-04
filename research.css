@@ -21,6 +21,7 @@ h1 {
     color: #D9B875;
     text-align: center;
     margin-top: 20px;
+    font-family: 'Times New Roman', Times, serif;
 }
 h3 {
     color: #D9B875;
@@ -28,6 +29,10 @@ h3 {
     margin-top: 20px;
     margin-left: 40px;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h2 {
+    color: #D9B875;
+    font-family: 'Times New Roman', Times, serif;
 }
 p {
     color: #f7f6f4;
@@ -83,14 +88,197 @@ html, body {
     object-fit: fill;
     filter: brightness(0.8);
 }
+.research-intro {
+   width: 90%;
+    margin: 80px auto;
+}
+.research-intro {
+    width: 85%;
+    margin: auto;
+    padding: 35px;
+    background-color: #19263A;
+    border-left: 4px solid #D9B875;
+    border-radius: 10px;
+}
+.research-intro p {
+    color: #f7f6f4;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 0;
+}
+.research-topics {
+    margin-top: 60px;
+}
+.research-topics {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+    padding: 20px;
+}
+.research-card {
+    background-color: #19263A;
+    padding: 30px;
+    border-radius: 10px;
+    border-bottom: 3px solid #D9B875;
+    transition: 0.3s ease;
+}
+.research-card:hover {
+    transform: translateY(-6px);
+    background-color: #24344D;
+}
+.research-card h2 {
+    color: #D9B875;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+.research-card p {
+    color: #f7f6f4;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+.research-card a {
+    display: inline-block;
+    color: #D9B875;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: 0.3s ease;
+}
+.research-card a:hover {
+    color: white;
+    transform: translateX(5px);
+}
+.books-section {
+    width: 90%;
+    margin: 80px auto;
+}
+.books-section > h1 {
+    color: #D9B875;
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.book-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.book-card {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background-color: #19263A;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 3px solid #D9B875;
+    transition: 0.3s ease;
+}
+.book-card:hover {
+    transform: translateY(-5px);
+    background-color: #24344D;
+}
+.book-card img {
+    width: 160px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.book-info {
+    flex: 1;
+}
+.book-info h2 {
+    color: #D9B875;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+.book-info p {
+    color: #f7f6f4;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+.book-info a {
+    display: inline-block;
+    color: #D9B875;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+.book-info a:hover {
+    color: white;
+    transform: translateX(5px);
+}
+.related-section {
+    width: 90%;
+    margin: 80px auto;
+}
+.related-section > h1 {
+    color: #D9B875;
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+.related-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+.related-card {
+    background-color: #19263A;
+    padding: 25px;
+    border-radius: 10px;
+    border-bottom: 3px solid #D9B875;
+    transition: 0.3s ease;
+}
+.related-card:hover {
+    transform: translateY(-5px);
+    background-color: #24344D;
+}
+.related-card h2 {
+    color: #D9B875;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+.related-card p {
+    color: #f7f6f4;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+.related-card a {
+    display: inline-block;
+    color: #D9B875;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+.related-card a:hover {
+    color: white;
+    transform: translateX(5px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 @media (max-width: 768px) {
-    .banner img {
+.banner img {
         width: 100%;
         height: 250px;
         aspect-ratio: 16 / 5;
         object-fit: cover;
-    }
-    .banner-text {
+}
+.banner-text {
     top: 50%;
     width: 95%;
 }
@@ -100,5 +288,67 @@ html, body {
 .banner-text p {
     font-size: 14px;
     width: 100%;
+}
+.research-section {
+        width: 92%;
+        margin: 50px auto;
+}
+.research-section > h1 {
+        font-size: 30px;
+        margin-bottom: 30px;
+}
+.research-intro {
+        width: 100%;
+        padding: 22px;
+}
+.research-intro h2 {
+        font-size: 22px;
+}
+.research-intro p {
+        font-size: 15px;
+}
+.research-topics {
+        grid-template-columns: 1fr;
+}
+.books-section {
+        width: 92%;
+        margin: 50px auto;
+}
+.books-section > h1 {
+        font-size: 30px;
+        margin-bottom: 30px;
+}
+.book-card {
+        flex-direction: column;
+        padding: 22px;
+        gap: 20px;
+        text-align: center;
+}
+.book-card img {
+        width: 170px;
+        height: 230px;
+}
+.book-info h2 {
+        font-size: 21px;
+}
+.book-info p {
+        font-size: 15px;
+}
+.related-section {
+    width: 92%;
+    margin: 50px auto;
+}
+.related-section > h1 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.related-container {
+    grid-template-columns: 1fr;
+}
+.related-card {
+    padding: 22px;
+}
+.related-card h2 {
+    font-size: 20px;
 }
 }

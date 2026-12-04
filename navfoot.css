@@ -84,6 +84,12 @@ footer a {
     font-weight: bold;
     text-decoration: none;
     position: relative;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+footer a:hover{
+     color: #fff;
+    transform: translateX(5px);
 }
 .footer-container {
     display: flex;
