@@ -15,7 +15,7 @@ document.getElementById("navbar").innerHTML = `
 <a class="nav-link" href="about.html">About</a>
 </li>
 <li class="nav-item">
-<a class="nav-link" href="Biography.html">Biography</a>
+<a class="nav-link" href="biography.html">Biography</a>
 </li>
 <li class="nav-item">
 <a class="nav-link" href="research.html">Books & Research</a>
