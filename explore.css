@@ -67,19 +67,13 @@ html {
 section {
     scroll-margin-top: 100px;
 }
-.banner img {
-     width: 100%;
-    height: 400px;
-    object-fit: cover;
-    display: block;
-}
 .banner {
     position: relative;
 }
 .banner img {
     width: 100%;
     height: 400px;
-    object-fit: cover;
+    object-fit: fill;
     filter: brightness(0.6);
 }
 .banner-text {
@@ -107,14 +101,74 @@ html, body {
     width: 100%;
     overflow-x: hidden;
 }
+.sitemap-section {
+    width: 90%;
+    margin: 80px auto;
+}
+.sitemap-section > h1 {
+    color: #D9B875;
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.sitemap-intro {
+    color: #f7f6f4;
+    text-align: center;
+    font-size: 17px;
+    margin-bottom: 50px;
+}
+.sitemap-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+.sitemap-card {
+    background-color: #19263A;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid rgba(217, 184, 117, 0.4);
+    transition: 0.3s ease;
+}
+.sitemap-card:hover {
+    transform: translateY(-5px);
+    background-color: #24344D;
+    border-color: #D9B875;
+}
+.sitemap-card h2 {
+    color: #D9B875;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+.sitemap-card h2 i {
+    margin-right: 10px;
+}
+.sitemap-card p {
+    color: #f7f6f4;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+.sitemap-card a {
+    display: inline-block;
+    color: #D9B875;
+    text-decoration: none;
+    margin: 5px 10px 5px 0;
+    transition: 0.3s ease;
+}
+.sitemap-card a:hover {
+    color: white;
+    transform: translateX(5px);
+}
+
+
 @media (max-width: 768px) {
-    .banner img {
-        width: 100%;
-        height: 250px;
-        aspect-ratio: 16 / 5;
-        object-fit: cover;
-    }
-    .banner-text {
+.banner img {
+    width: 100%;
+    height: 250px;
+    aspect-ratio: 16 / 5;
+    object-fit: cover;
+}
+.banner-text {
     top: 50%;
     width: 95%;
 }
@@ -124,5 +178,28 @@ html, body {
 .banner-text p {
     font-size: 14px;
     width: 100%;
+}
+.sitemap-section {
+    width: 92%;
+    margin: 50px auto;
+}
+.sitemap-section > h1 {
+    font-size: 30px;
+}
+.sitemap-intro {
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+.sitemap-container {
+    grid-template-columns: 1fr;
+}
+.sitemap-card {
+    padding: 22px;
+}
+.sitemap-card h2 {
+    font-size: 21px;
+}
+.sitemap-card p {
+    font-size: 15px;
 }
 }
