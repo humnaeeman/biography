@@ -38,7 +38,7 @@ document.getElementById("footer").innerHTML = `
 <li><h3>Important Links</h3></li>
 <li><a href="index.html">Home</a></li>
 <li><a href="about.html">About</a></li>
-<li><a href="explore.html">Explore</a></li>
+<li><a href="Explore.html">Explore</a></li>
 <li><a href="gallery.html">Gallery</a></li>
 </ul>
 <ul class="footer-items">
