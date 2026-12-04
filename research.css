@@ -256,7 +256,11 @@ html, body {
     color: white;
     transform: translateX(5px);
 }
-
+.page-heading {
+    font-size: 42px;
+    margin: 35px 0;
+    letter-spacing: 1px;
+}
 
 
 
@@ -350,5 +354,9 @@ html, body {
 }
 .related-card h2 {
     font-size: 20px;
+}
+.page-heading {
+        font-size: 30px;
+        margin: 25px 0;
 }
 }

@@ -361,7 +361,7 @@ html, body {
 .div-content img {
     width: 90%;
     height: 220px;
-    object-fit: fill;
+    object-fit: cover;
     margin: 15px auto;
     order: -1;
 }
@@ -386,9 +386,9 @@ html, body {
 font-size: 30px;
 margin-bottom: 40px;
 }
-.tieline::before {
-left: 10px;
-transform: none;
+.timeline::before {
+    left: 10px;
+    transform: none;
 }
 .timeline-item {
 width: 100%;
@@ -411,5 +411,10 @@ font-size: 19px;
 }
 .timeline-content p {
 font-size: 15px;
+}
+.biography p {
+    margin: 12px 20px;
+    font-size: 16px;
+    line-height: 1.7;
 }
 }

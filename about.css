@@ -298,6 +298,7 @@ html, body {
     object-fit: cover;
     border-radius: 10px;
     border: 4px solid #D9B875;
+    transition: transform 0.3s ease;
 }
 .about-laureate img:hover {
   transform: scale(1.05);
@@ -316,58 +317,113 @@ html, body {
     font-size: 17px;
     line-height: 1.8;
 }
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .content-div {
+        gap: 20px;
+    }
+    .intro img {
+        width: 45%;
+        height: 400px;
+    }
+    .about-laureate {
+        gap: 25px;
+    }
+    .about-laureate img {
+        width: 35%;
+    }
+    .laureate-intro {
+        width: 65%;
+    }
+    .selection p {
+        font-size: 21px;
+    }
+    .ceremonies p {
+        margin-right: 10%;
+    }
+}
 @media (max-width: 768px) {
-.banner img {
-        width: 100%;
+    .banner img {
         height: 250px;
-        aspect-ratio: 16 / 5;
         object-fit: cover;
-}
-.banner-text {
-    top: 50%;
-    width: 95%;
-}
-.banner-text h1 {
-    font-size: 28px;
-}
-.banner-text p {
-    font-size: 14px;
-    width: 100%;
-}
-.bio-banner img {
+    }
+    .banner-text {
+        top: 50%;
+        width: 95%;
+    }
+    .banner-text h1 {
+        font-size: 28px;
+    }
+    .banner-text p {
+        font-size: 14px;
         width: 100%;
+    }
+    .bio-banner img {
         height: 250px;
-        aspect-ratio: 16 / 5;
-        object-fit: fill;
-}v
-.content-div {
-     width: 90%;
+        object-fit: cover;
+    }
+    .content-div {
+        width: 90%;
         flex-direction: column;
         align-items: center;
-}
-.content-div p {
-        width: 90%;
     }
-.intro img {
+    .content-div p {
+        width: 90%;
+        margin-left: 0;
+    }
+    .intro img {
         width: 90%;
         height: auto;
         object-fit: contain;
     }
-.cards {
-        grid-template-columns: repeat(2, 1fr);
+    .intro h2 {
+        font-size: 36px;
     }
-.cards {
+    .cards {
         grid-template-columns: 1fr;
     }
-.about-laureate {
+    .selection p {
+        font-size: 18px;
+        line-height: 1.6;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    .selection h2 {
+        font-size: 28px;
+        margin-left: 20px;
+    }
+    .ceremonies p {
+        font-size: 16px;
+        line-height: 1.7;
+        margin: 10px 20px;
+    }
+    .ceremonies h3 {
+        font-size: 28px;
+        margin-left: 20px;
+    }
+    .ceremonies h4 {
+        font-size: 28px;
+    }
+    .about-laureate {
         flex-direction: column;
         align-items: center;
     }
-.about-laureate img,
-.laureate-intro {
+    .about-laureate img,
+    .laureate-intro {
         width: 100%;
     }
-.about-laureate img {
+    .about-laureate img {
         height: 300px;
-    }    
+    }
+    .laureate-intro h2 {
+        font-size: 25px;
+        margin-left: 0;
+    }
+    .laureate-intro p {
+        font-size: 16px;
+        margin-left: 0;
+    }
 }
