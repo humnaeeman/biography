@@ -116,7 +116,7 @@ section {
 }
 .bio-banner img {
     width: 100%;
-    height: 450px;
+    height: 600px;
     object-fit: cover;
     filter: brightness(0.6);
 }
