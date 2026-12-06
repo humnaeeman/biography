@@ -19,6 +19,17 @@
     display: flex;
     align-items: center;
 }
+.visitor-count {
+    display: inline-block;
+    color: #D9B875;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 5px;
+    border: 2px solid #D9B875;
+    border-radius: 18px;
+    padding: 6px;
+}
 .navbar-collapse {
     flex-grow: 1;
 }
@@ -172,6 +183,11 @@ a:not(.logo):hover::after {
         height: 70px;
         object-fit: contain;
     }
+    .visitor-count {
+    font-size: 10px;
+    padding: 5px 7px;
+    margin-left: 5px;
+}
 }
 /* TABLET FOOTER */
 @media (min-width: 768px) and (max-width: 991px) {
@@ -219,6 +235,40 @@ a:not(.logo):hover::after {
         font-size: 17px;
         padding: 0 15px;
         line-height: 1.5;
+    }
+}
+
+
+/* CONTINUOUS TICKER */
+.ticker {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 45px;
+    background-color: #19263A;
+    border-top: 1px solid #D9B875;
+    overflow: hidden;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+}
+
+.ticker-content {
+    color: #D9B875;
+    font-size: 17px;
+    font-weight: bold;
+    white-space: nowrap;
+    display: inline-block;
+    padding-left: 100%;
+    animation: tickerMove 25s linear infinite;
+}
+@keyframes tickerMove {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
     }
 }
 

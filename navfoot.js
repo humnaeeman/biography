@@ -30,6 +30,7 @@ document.getElementById("navbar").innerHTML = `
 <a class="nav-link" href="contact.html">Contact us</a>
 </li>
 </ul>
+<span class="visitor-count">Visitors: 1,250</span>
 </div>
 `;
 
@@ -62,3 +63,83 @@ document.getElementById("footer").innerHTML = `
 <a class="social-icon" href="https://www.linkedin.com/company/twitter"><i class="fa-brands fa-twitter"></i></a></li>
 </ul>
 `;
+
+
+// TICKER
+document.body.insertAdjacentHTML("beforeend", `
+    <div class="ticker">
+        <div class="ticker-content" id="tickerContent">
+            Loading date, time and location...
+        </div>
+    </div>
+
+    <span id="visitorLocation" style="display:none;">
+        Location: Getting location...
+    </span>
+`);
+
+function updateTicker() {
+    let now = new Date();
+
+    let date = now.toLocaleDateString();
+    let time = now.toLocaleTimeString();
+
+    let location = document.getElementById("visitorLocation").textContent;
+
+    let info = `📅 Date: ${date}  |  🕒 Time: ${time}  |  📍 ${location}`;
+
+    document.getElementById("tickerContent").textContent =
+        info + "     ✦     " + info;
+}
+
+function getVisitorLocation() {
+    if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(
+            async function(position) {
+                let lat = position.coords.latitude;
+                let lon = position.coords.longitude;
+
+                try {
+                    let response = await fetch(
+                        `https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${lat}&lon=${lon}`
+                    );
+
+                    let data = await response.json();
+                    let address = data.address;
+
+                    let city = address.city ||
+                               address.town ||
+                               address.village ||
+                               address.suburb ||
+                               "Unknown City";
+
+                    let country = address.country || "";
+
+                    document.getElementById("visitorLocation").textContent =
+                        `Location: ${city}, ${country}`;
+
+                } catch (error) {
+                    document.getElementById("visitorLocation").textContent =
+                        "Location: Unavailable";
+                }
+
+                updateTicker();
+            },
+            function() {
+                document.getElementById("visitorLocation").textContent =
+                    "Location: Permission Denied";
+
+                updateTicker();
+            }
+        );
+    } else {
+        document.getElementById("visitorLocation").textContent =
+            "Location: Not Supported";
+
+        updateTicker();
+    }
+}
+
+getVisitorLocation();
+updateTicker();
+setInterval(updateTicker, 1000);
