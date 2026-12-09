@@ -30,7 +30,9 @@ document.getElementById("navbar").innerHTML = `
 <a class="nav-link" href="contact.html">Contact us</a>
 </li>
 </ul>
-<span class="visitor-count">Visitors: 1,250</span>
+<span class="visitor-count">
+Visitors: <span id="visitorCount">0</span>
+</span>
 </div>
 `;
 
@@ -64,6 +66,17 @@ document.getElementById("footer").innerHTML = `
 </ul>
 `;
 
+// VISITOR COUNTER
+let visitorCount = localStorage.getItem("visitorCount") || 0;
+
+if (!sessionStorage.getItem("visited")) {
+    visitorCount++;
+    localStorage.setItem("visitorCount", visitorCount);
+    sessionStorage.setItem("visited", "true");
+}
+
+document.getElementById("visitorCount").textContent = visitorCount;
+
 
 // TICKER
 document.body.insertAdjacentHTML("beforeend", `
@@ -89,7 +102,7 @@ function updateTicker() {
     let info = `📅 Date: ${date}  |  🕒 Time: ${time}  |  📍 ${location}`;
 
     document.getElementById("tickerContent").textContent =
-        info + "     ✦     " + info;
+         info ;
 }
 
 function getVisitorLocation() {

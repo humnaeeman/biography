@@ -145,6 +145,7 @@ footer .footer-items {
     text-align: center;
     justify-content: center;
     align-items: center;
+    margin-bottom: 55px;
 }
 a:not(.logo):hover::after {
     transform: scaleX(1);
