@@ -34,7 +34,8 @@ jobs:
       - name: Upload Website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './Source Code'
+          path: './source code'
+  
 
       - name: Deploy
         id: deployment
